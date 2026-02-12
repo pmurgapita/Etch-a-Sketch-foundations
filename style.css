@@ -11,6 +11,7 @@ body{
     flex-wrap:Wrap;
     height: 900px;
     width: 900px;
+    background-color: black;
 }
 
 .square {
