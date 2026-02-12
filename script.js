@@ -11,6 +11,9 @@ for (i = 0; i < (number**2); i++){
 arrayOfDivs.forEach(() => {
     const square = document.createElement("div");
     square.classList.add("square");
+    let divBoxCalc = (100/Math.sqrt(arrayOfDivs.length));
+    square.style.width = `${divBoxCalc}%`;
+    square.style.height = `${divBoxCalc}%`;
     outsideContainer.appendChild(square);
     square.addEventListener("mouseover", () => {
         square.style.backgroundColor = "green"

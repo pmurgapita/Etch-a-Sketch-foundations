@@ -9,16 +9,18 @@ body{
 .container {
     display:flex;
     flex-wrap:Wrap;
-    height:380px;
-    width: 380px;
-    gap:4px;
+    height: 900px;
+    width: 900px;
 }
 
 .square {
-    height:16px;
-    width: 16px;
+    box-sizing: border-box;
     border: 2px black solid;
     background-color: blue;
+}
+
+.square2 {
+
 }
 
 button {
